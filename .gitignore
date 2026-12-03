@@ -37,3 +37,4 @@ site/
 # Editor settings
 .idea/
 .vscode/
+.claude/settings.local.json
