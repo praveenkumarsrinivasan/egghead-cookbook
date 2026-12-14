@@ -118,19 +118,19 @@ Knowing your grill temperature is only half the equation. You also need to know 
 | **Beef** | Steak (medium-rare) | 130–135°F / 54–57°C |
 | **Beef** | Roast (medium) | 140–145°F / 58–60°C |
 | **Beef** | Brisket (pulled) | 205°F / 96°C |
-| **Beef** | Ground | 160°F / 71°C |
+| **Beef** | Ground | 167°F / 75°C for 30 seconds |
 | **Pork** | Loin / chops | 145°F / 63°C |
 | **Pork** | Shoulder / pulled | 205°F / 96°C |
-| **Pork** | Ground | 160°F / 71°C |
+| **Pork** | Ground | 167°F / 75°C for 30 seconds |
 | **Pork** | Ham | 160°F / 71°C |
-| **Chicken** | White meat | 165°F / 74°C |
-| **Chicken** | Dark meat | 175°F / 79°C |
-| **Turkey** | Whole | 165°F / 74°C |
+| **Chicken** | White meat | 167°F / 75°C for 30 seconds |
+| **Chicken** | Dark meat | 167°F / 75°C for 30 seconds minimum; 175°F / 79°C for texture |
+| **Turkey** | Whole | 167°F / 75°C for 30 seconds |
 | **Lamb** | Leg / rack (medium) | 145°F / 63°C |
 | **Lamb** | Shoulder (pulled) | 205°F / 96°C |
 | **Fish** | Cooked through | 145°F / 63°C |
 | **Venison** | Loin (medium) | 140°F / 58–60°C |
-| **Duck** | Whole | 165–175°F / 75–80°C |
+| **Duck** | Whole | 167°F / 75°C for 30 seconds minimum |
 
 ### Smoking Woods by Meat
 
@@ -168,10 +168,10 @@ Knowing your grill temperature is only half the equation. You also need to know 
 | Lamb | Shoulder | 320°F / 160°C (slow) | — | — | 90–95°C |
 | Pork | Loin roast | 350°F / 180°C | — | 63–65°C | 70°C |
 | Pork | Shoulder / Butt | 320°F / 160°C (slow) | — | — | 90–95°C |
-| Chicken | Whole bird | 350°F / 180°C | — | — | 74–75°C |
-| Chicken | Thighs / drumsticks | 400°F / 200°C | — | — | 75–80°C |
-| Turkey | Whole | 340°F / 170°C | — | — | 74–75°C |
-| Duck | Whole | 350°F / 180°C | — | — | 75–80°C |
+| Chicken | Whole bird | 350°F / 180°C | — | — | 75°C for 30 seconds |
+| Chicken | Thighs / drumsticks | 400°F / 200°C | — | — | 75°C for 30 seconds minimum |
+| Turkey | Whole | 340°F / 170°C | — | — | 75°C for 30 seconds |
+| Duck | Whole | 350°F / 180°C | — | — | 75°C for 30 seconds |
 | Venison | Leg / loin | 350°F / 180°C | 50–52°C | 58–60°C | 65°C |
 
 ---
@@ -186,7 +186,7 @@ Resting allows juices to redistribute through the meat. Cut too early and they r
 | Pork | 10–20 min |
 | Chicken / Turkey | 10–20 min |
 
-Internal temperature will rise **3–10°F (2–5°C) during resting** — account for this by pulling meat off slightly below your target.
+Internal temperature can rise during resting. For poultry and minced meat, verify the cooking temperature and hold time before taking the meat off the heat; don’t rely on resting to make it safe.
 
 ---
 
@@ -208,9 +208,9 @@ The kamado's ceramic walls and adjustable vents make precise temperature control
 Bacteria multiply rapidly in this range. Meat should pass through it as quickly as possible.
 
 - Never leave raw or partially cooked meat in this range for more than **2 hours** (1 hour if ambient temperature is above 90°F).
-- Poultry must reach **165°F / 74°C** — no exceptions.
-- Pork is safe at **145°F / 63°C + rest**.
-- Ground meat of any kind must reach **160°F / 71°C** (bacteria is mixed throughout during grinding).
+- **Poultry and minced meat** (including burgers and sausages): use **75°C (167°F) for 30 seconds** as a simple home-cooking target. [New Zealand Food Safety](https://www.mpi.govt.nz/food-safety-home/preparing-and-storing-food-safely-at-home/safe-food-preparation-cooking-and-storage-at-home) also lists 70°C for 3 minutes or 65°C for 15 minutes.
+- For a whole turkey, check the thickest part of the breast and the innermost parts of the thigh and wing, avoiding bone. Cook stuffing separately.
+- The pork loin and chop targets above are for whole cuts, not mince.
 - Always use a **probe thermometer** — colour is not a reliable indicator of doneness.
 
 ---

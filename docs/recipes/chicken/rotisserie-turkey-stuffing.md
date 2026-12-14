@@ -2,7 +2,7 @@
 
 ## Overview
 
-Herb-heavy turkey prep with a cream-cheese base and simple aromatic stuffing.
+Rotisserie turkey with herb cream cheese under the skin and apple and onion roasted separately.
 
 ## Recipe Essentials
 
@@ -29,7 +29,7 @@ Herb cream cheese:
 - 1 bundle thyme, chopped
 - 1 bundle rosemary, chopped
 
-Stuffing aromatics:
+Aromatics to roast separately:
 
 - 1 apple, sliced
 - 1 onion, sliced
@@ -38,9 +38,10 @@ Stuffing aromatics:
 
 1. The day before, mix cream cheese with chopped herbs; refrigerate.
 2. The day of, loosen the skin and spread herb cream cheese underneath.
-3. Stuff the cavity with apple and onion slices.
-4. Rotisserie roast until the turkey is cooked through; rest before carving.
+3. Leave the turkey cavity empty. Roast the apple and onion in a separate dish to serve alongside the turkey.
+4. Rotisserie roast the turkey. Near the end of cooking, stop the rotisserie to check with a food thermometer. Probe the thickest part of the breast and the innermost parts of the thigh and wing, without touching bone. Keep cooking until each spot reaches **at least 75°C (167°F) for 30 seconds**. Rest before carving; don’t rely on resting to reach the cooking target.
 
 ## Notes
 
-- Step 4 is inferred; the source focuses on prep for rotisserie cooking.
+- The original source focuses on preparation; the roasting and doneness instructions are an adaptation.
+- See the [Temperature Guide](../techniques/the-complete-temperature-guide.md#part-8-food-safety) and [New Zealand Food Safety home cooking guidance](https://www.mpi.govt.nz/food-safety-home/preparing-and-storing-food-safely-at-home/safe-food-preparation-cooking-and-storage-at-home).
