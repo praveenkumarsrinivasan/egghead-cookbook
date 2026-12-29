@@ -88,6 +88,7 @@ No recipes yet.
 
 ### Desserts
 
+- [Apple Crumble](recipes/desserts/apple-crumble.md)
 - [Baked Cheesecake](recipes/desserts/baked-cheesecake.md)
 - [Cast Iron Layered Apple Pie](recipes/desserts/cast-iron-layered-apple-pie.md)
 
